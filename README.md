@@ -140,6 +140,8 @@ After deployment, Streamlit will provide a public app URL.
 2. Choose a preset profile, or adjust the physicochemical values using the controls.
 3. View the prediction in the results panel.
 4. Review the high-quality probability and feature-importance chart.
+<img width="1778" height="832" alt="Screenshot 2026-11-30 135343" src="https://github.com/user-attachments/assets/01f2f2ab-18fb-4e14-9a5b-174d91d58c17" />
+<img width="1827" height="837" alt="Screenshot 2026-11-30 134900" src="https://github.com/user-attachments/assets/dbe52190-33c8-42fe-bfe5-29b1e8dccae3" />
 
 ## Model Details
 
