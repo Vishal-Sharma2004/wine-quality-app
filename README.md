@@ -115,13 +115,24 @@ The script uses a stratified 80/20 train-test split configuration, but currently
 
 ## Run the Streamlit App
 
-Make sure both model files are present in the project folder, then run:
+The app automatically downloads the UCI datasets and trains both models on its first launch if the saved model files are not present. The generated model files are cached for subsequent runs. You can also train them manually with the script below:
 
 ```bash
 streamlit run app.py
 ```
 
 Streamlit will display a local URL in the terminal. Open that URL in your browser.
+
+## Deploy Online
+
+This is a Streamlit application, so GitHub stores the source code while Streamlit Community Cloud hosts the running app. To deploy:
+
+1. Open https://share.streamlit.io/ and sign in with GitHub.
+2. Select **Create app** and choose this repository: `Vishal-Sharma2004/wine-quality-app`.
+3. Select the `main` branch and set the main file path to `app.py`.
+4. Select **Deploy**. The first launch downloads the datasets and trains the models, so initial startup may take a few minutes.
+
+After deployment, Streamlit will provide a public app URL.
 
 ## How to Use
 
